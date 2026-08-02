@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#252B42;
+}
+
+/* Header */
+
+header{
+    width:90%;
+    margin:auto;
+    padding:25px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.right a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+}
+
+.right button{
+    background:#23A6F0;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.sector{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+  
+}
+
+.hero{
+    text-align:center;
+    color:white;
+    margin-top:80px;
+}
+
+.hero h4{
+    color:#23A6F0;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    line-height:80px;
+}
+
+.hero p{
+    margin:30px auto;
+    width:600px;
+    font-size:20px;
+    line-height:30px;
+}
+
+.btn{
+    margin-top:30px;
+}
+
+.b1{
+    background:#23A6F0;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:5px;
+    margin-right:10px;
+    cursor:pointer;
+}
+
+.b2{
+    background:transparent;
+    color:#23A6F0;
+    border:2px solid #23A6F0;
+    padding:15px 30px;
+    border-radius:5px;
+    cursor:pointer;
+}
+aside img{
+    height: 400px;
+    width: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 60px;
+
+}
+
+
+/* for image */
+
+aside{
+    position: relative;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+aside img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.score-box{
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 420px;
+    background:white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.score-box p{
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #333;
+}
+
+.player{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.player:last-child{
+    margin-bottom: 0;
+}
+
+.player span{
+    font-size: 15px;
+    color: #444;
+}
+
+.score{
+    display: flex;
+    gap: 10px;
+}
+
+.score span{
+    width: 35px;
+    height: 35px;
+    background: #eef2ff;
+    color: #333;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
