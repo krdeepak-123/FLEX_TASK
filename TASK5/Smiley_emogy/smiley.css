@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.face{
+    height: 500px;
+    width: 500px;
+    background-color: yellow;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border-radius: 50%;
+}
+.eye_container{
+   
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+   
+}
+.eye{
+
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    animation-name: eyeRotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+   
+}
+
+@keyframes eyeRotate {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.eye-boll{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    position: absolute;
+    left: 45px;
+    border-radius: 50%;
+}
+.mouth_container{
+    border-radius: 50%;
+}
+.mouth{
+    height: 200px;
+    width: 150px;
+    background-color: red;
+    margin: 0 auto;
+    border-radius: 0 0 50% 50%;
+    animation-name: mouthslide;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;  
+}
+@keyframes mouthslide {
+    from {
+        transform: translateY(20px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
